@@ -1,0 +1,27 @@
+.App {
+  text-align: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.profil {
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  display: inline-block;
+  background-color: #f9f9f9;
+}
+
+.profil img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.timer {
+  margin-top: 30px;
+  font-style: italic;
+  color: #555;
+}
